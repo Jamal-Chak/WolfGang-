@@ -1,0 +1,26 @@
+{
+  "urban-core-set": {
+    "id": "urban-core-set",
+    "title": "Urban Core Set",
+    "description": "Structured layers designed to carry you through every phase of the day.",
+    "price": 280
+  },
+  "velocity-jacket": {
+    "id": "velocity-jacket",
+    "title": "Velocity Jacket",
+    "description": "Lightweight protection with a precise silhouette and premium finish.",
+    "price": 220
+  },
+  "discipline-shorts": {
+    "id": "discipline-shorts",
+    "title": "Discipline Shorts",
+    "description": "Performance-driven comfort with understated confidence.",
+    "price": 120
+  },
+  "anchor-hoodie": {
+    "id": "anchor-hoodie",
+    "title": "Anchor Hoodie",
+    "description": "Premium hoodie built for warmth and form.",
+    "price": 180
+  }
+}
